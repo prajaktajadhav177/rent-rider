@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562736413647",
+    "project_id": "rentride-3bc29",
+    "storage_bucket": "rentride-3bc29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562736413647:android:0f4b8e6a0c8267f08db0ba",
+        "android_client_info": {
+          "package_name": "com.example.abc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANUqFmi5yGvVVMq-5sY6SuSr8Krbl91lQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
